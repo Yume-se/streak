@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "badge": "Now Available",
+    "title": "Create Everything.",
+    "subtitle": "AI-powered creative platform. Generate images, videos, music, and apps in seconds.",
+    "cta": "See What's Possible"
+  },
+  "gallery": {
+    "badge": "AI Generated",
+    "title": "Created in Seconds",
+    "subtitle": "Images by Google Gemini. Videos by Veo 3.0. All from text prompts.",
+    "imageLabel": "Image",
+    "videoLabel": "Video",
+    "aiImage": "AI Image • Gemini",
+    "aiVideo": "AI Video • Veo 3.0",
+    "aiMotion": "AI Motion • Google Veo 3.0"
+  },
+  "demos": {
+    "title": "Try It Yourself",
+    "subtitle": "Interactive demos. No signup required.",
+    "music": {
+      "badge": "AI Audio",
+      "title": "AI Music Player",
+      "subtitle": "Real AI-generated music. Three different moods. Hit play.",
+      "generated": "AI Generated • Mureka"
+    },
+    "snake": {
+      "badge": "Game",
+      "title": "Pixel Snake",
+      "subtitle": "Classic reimagined. Arrow keys or swipe to play.",
+      "play": "Play",
+      "restart": "Restart",
+      "playAgain": "Play Again",
+      "score": "Score",
+      "gameOver": "Game Over! Score: {score}",
+      "pressPlay": "Press Play to Start"
+    },
+    "canvas": {
+      "badge": "Creative",
+      "title": "Flow Canvas",
+      "subtitle": "Move your cursor to paint. Save your creation.",
+      "clear": "Clear",
+      "save": "Save"
+    }
+  },
+  "features": {
+    "title": "Built Different",
+    "subtitle": "First principles thinking. Zero complexity.",
+    "instant": {
+      "title": "Instant",
+      "description": "Describe it. Get it. No waiting, no configuration."
+    },
+    "focused": {
+      "title": "Focused",
+      "description": "One goal: turn your ideas into reality. Nothing else."
+    },
+    "limitless": {
+      "title": "Limitless",
+      "description": "Images, videos, music, apps. If you can imagine it, build it."
+    }
+  },
+  "cta": {
+    "title": "Ready to build something amazing?",
+    "subtitle": "Join the creators who are shaping the future.",
+    "button": "Get Started — It's Free"
+  },
+  "footer": {
+    "text": "SeaSpark. Built with obsession for craft."
+  },
+  "modal": {
+    "title": "Welcome to SeaSpark",
+    "description": "This is a demo template showcasing the platform's potential. Connect your backend to unlock the full creative experience.",
+    "button": "Got it"
+  }
+}
